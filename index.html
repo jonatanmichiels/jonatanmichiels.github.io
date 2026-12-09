@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jonatan Michiels · Senior Full-Stack Developer</title>
   <meta name="description" content="Jonatan Michiels, senior full-stack developer from Bruges, Belgium. React, TypeScript, Ruby and Ruby on Rails, with experience in healthcare and edtech software.">
+  <meta name="theme-color" content="#0d1726">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://carreer.joweb.be/">
   <meta property="og:type" content="profile">
@@ -13,28 +14,44 @@
   <meta property="og:description" content="React, TypeScript, Ruby and Ruby on Rails. 10+ years of experience in healthcare and edtech software.">
   <meta property="og:image" content="https://carreer.joweb.be/profile.jpg">
   <meta name="twitter:card" content="summary">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <header>
-      <img src="profile.jpg" alt="" class="avatar" width="96" height="96">
+  <div class="sheet">
+    <header class="masthead">
+      <img src="profile.jpg" alt="" class="avatar" width="72" height="72">
       <h1>Jonatan Michiels</h1>
-      <p class="subtitle">Senior Full-Stack Developer · React, TypeScript, Ruby on Rails</p>
-      <p class="contact">
-        <a href="https://www.linkedin.com/in/jonatan-michiels-b7a545b3/" target="_blank" rel="noopener" class="contact-link">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
-      </p>
+      <p class="role">Senior Full-Stack Developer</p>
+      <p class="pitch">10+ years building healthcare and edtech software.</p>
+      <p class="stack">React · TypeScript · Ruby on Rails</p>
       <ul class="meta">
         <li>Bruges region, Belgium</li>
         <li id="age">30 years old</li>
         <li>Driver’s licence B</li>
       </ul>
+      <a class="action" href="https://www.linkedin.com/in/jonatan-michiels-b7a545b3/" target="_blank" rel="noopener">
+        LinkedIn
+        <svg class="action-icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5"/></svg>
+        <span class="visually-hidden"> (opens in a new tab)</span>
+      </a>
     </header>
+
+    <nav class="sections" aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#volunteering">Volunteering</a></li>
+        <li><a href="#languages">Languages</a></li>
+      </ul>
+    </nav>
 
     <main>
       <section class="section" id="about" aria-labelledby="about-title">
         <h2 id="about-title">About</h2>
-        <p class="about-text">Senior full-stack developer with 10+ years of experience in React, TypeScript, Ruby and Ruby on Rails. Most of that time spent on healthcare software for kidney care and dialysis (NephroFlow), now on edtech (Brightbook at Lichtvis). Known for precision, discipline and a strong eye for detail.</p>
+        <p class="prose">Senior full-stack developer with 10+ years of experience in React, TypeScript, Ruby and Ruby on Rails. Most of that time spent on healthcare software for kidney care and dialysis (NephroFlow), now on edtech (Brightbook at Lichtvis). Known for precision, discipline and a strong eye for detail.</p>
       </section>
 
       <section class="section" id="skills" aria-labelledby="skills-title">
@@ -92,65 +109,72 @@
         <h2 id="experience-title">Experience</h2>
         <ol class="entries">
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Full-Stack Developer</h3>
-              <span class="entry-dates"><time datetime="2025-01">Jan 2025</time> – Present</span>
-            </div>
+            <h3 class="entry-role">Full-Stack Developer</h3>
             <p class="entry-org">Lichtvis · Bruges</p>
+            <div class="span" style="--m: 23" data-start="2025-01">
+              <p class="span-label"><time datetime="2025-01">Jan 2025</time> – present <span class="span-length">1 yr 11 mo</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">Building Brightbook, a learning and development tool that supports classroom teaching. Lichtvis is a leading distributor of school books across Belgium.</p>
           </li>
 
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Consultant</h3>
-              <span class="entry-dates"><time datetime="2024-10">Oct 2024</time> – <time datetime="2025-01">Jan 2025</time></span>
-            </div>
+            <h3 class="entry-role">Consultant</h3>
             <p class="entry-org">Axxes IT Consultancy · Ghent</p>
+            <div class="span" style="--m: 3">
+              <p class="span-label"><time datetime="2024-10">Oct 2024</time> – <time datetime="2025-01">Jan 2025</time> <span class="span-length">3 mo</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">IT consulting. Self-directed learning and soft-skills training.</p>
           </li>
 
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Software Engineer</h3>
-              <span class="entry-dates"><time datetime="2021-02">Feb 2021</time> – <time datetime="2024-10">Oct 2024</time></span>
-            </div>
+            <h3 class="entry-role">Software Engineer</h3>
             <p class="entry-org">Nipro Digital Technologies Europe · Bruges</p>
+            <div class="span" style="--m: 44">
+              <p class="span-label"><time datetime="2021-02">Feb 2021</time> – <time datetime="2024-10">Oct 2024</time> <span class="span-length">3 yr 8 mo</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">Continued on NephroFlow after Nipro took over NephroFlow NV. Feature development for the NephroFlow dialysis web application and the QualityDesk test software.</p>
           </li>
 
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Consultant</h3>
-              <span class="entry-dates"><time datetime="2019-10">Oct 2019</time> – <time datetime="2021-02">Feb 2021</time></span>
-            </div>
+            <h3 class="entry-role">Consultant</h3>
             <p class="entry-org">Ordina NV · Mechelen</p>
+            <div class="span" style="--m: 16">
+              <p class="span-label"><time datetime="2019-10">Oct 2019</time> – <time datetime="2021-02">Feb 2021</time> <span class="span-length">1 yr 4 mo</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">IT consulting. Assignment at TVH Parts as a React and Angular developer across multiple squads.</p>
           </li>
 
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Software Engineer</h3>
-              <span class="entry-dates"><time datetime="2017-08">Aug 2017</time> – <time datetime="2019-10">Oct 2019</time></span>
-            </div>
+            <h3 class="entry-role">Software Engineer</h3>
             <p class="entry-org">NephroFlow NV · Bruges</p>
+            <div class="span" style="--m: 26">
+              <p class="span-label"><time datetime="2017-08">Aug 2017</time> – <time datetime="2019-10">Oct 2019</time> <span class="span-length">2 yr 2 mo</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">Startup building NephroFlow, software for kidney care and dialysis. Feature development, maintenance and on-call support.</p>
           </li>
 
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Multimedia Developer</h3>
-              <span class="entry-dates"><time datetime="2016-07">Jul 2016</time> – <time datetime="2017-07">Jul 2017</time></span>
-            </div>
+            <h3 class="entry-role">Multimedia Developer</h3>
             <p class="entry-org">Ocular BVBA · Zwevezele</p>
+            <div class="span" style="--m: 12">
+              <p class="span-label"><time datetime="2016-07">Jul 2016</time> – <time datetime="2017-07">Jul 2017</time> <span class="span-length">1 yr</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">Frontend development on the in-house CMS. Maintained existing applications and built new interactive ones.</p>
           </li>
 
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Intern</h3>
-              <span class="entry-dates"><time datetime="2016-02">Feb 2016</time> – <time datetime="2016-05">May 2016</time></span>
-            </div>
+            <h3 class="entry-role">Intern</h3>
             <p class="entry-org">Bubble Post · Ghent</p>
+            <div class="span" style="--m: 3">
+              <p class="span-label"><time datetime="2016-02">Feb 2016</time> – <time datetime="2016-05">May 2016</time> <span class="span-length">3 mo</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">Degree internship at a sustainable urban logistics startup.</p>
           </li>
         </ol>
@@ -160,18 +184,17 @@
         <h2 id="education-title">Education</h2>
         <ol class="entries">
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Bachelor’s, New Media &amp; Communication Technology</h3>
-              <span class="entry-dates"><time datetime="2013">2013</time> – <time datetime="2016">2016</time></span>
-            </div>
+            <h3 class="entry-role">Bachelor’s, New Media &amp; Communication Technology</h3>
             <p class="entry-org">Howest · Kortrijk</p>
+            <div class="span" style="--m: 36">
+              <p class="span-label"><time datetime="2013">2013</time> – <time datetime="2016">2016</time> <span class="span-length">3 yr</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
           </li>
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Secondary school, Technical Sciences</h3>
-              <span class="entry-dates"><time datetime="2013">2013</time></span>
-            </div>
+            <h3 class="entry-role">Secondary school, Technical Sciences</h3>
             <p class="entry-org">Immaculata · Bruges</p>
+            <p class="span-label">Graduated <time datetime="2013">2013</time></p>
           </li>
         </ol>
       </section>
@@ -180,11 +203,12 @@
         <h2 id="volunteering-title">Volunteering</h2>
         <ol class="entries">
           <li class="entry">
-            <div class="entry-header">
-              <h3 class="entry-role">Head youth leader <span class="entry-gloss">(<span lang="nl">hoofdanimator</span>)</span></h3>
-              <span class="entry-dates"><time datetime="2012-04">Apr 2012</time> – <time datetime="2020-04">Apr 2020</time></span>
-            </div>
+            <h3 class="entry-role">Head youth leader <span class="entry-gloss">(<span lang="nl">hoofdanimator</span>)</span></h3>
             <p class="entry-org">Kazou vzw · Bruges</p>
+            <div class="span" style="--m: 96">
+              <p class="span-label"><time datetime="2012-04">Apr 2012</time> – <time datetime="2020-04">Apr 2020</time> <span class="span-length">8 yr</span></p>
+              <span class="span-line" aria-hidden="true"></span>
+            </div>
             <p class="entry-desc">Led volunteer teams organizing holiday camps for one of Belgium’s largest youth organizations.</p>
           </li>
         </ol>
@@ -192,13 +216,13 @@
 
       <section class="section" id="languages" aria-labelledby="languages-title">
         <h2 id="languages-title">Languages</h2>
-        <p class="languages">Dutch (native) · English (fluent)</p>
+        <p class="prose">Dutch (native) · English (fluent)</p>
       </section>
     </main>
 
     <footer>
       <p>© <span id="year">2026</span> Jonatan Michiels</p>
-      <a href="https://www.linkedin.com/in/jonatan-michiels-b7a545b3/" target="_blank" rel="noopener" class="contact-link">Connect on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a href="https://www.linkedin.com/in/jonatan-michiels-b7a545b3/" target="_blank" rel="noopener">Connect on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
     </footer>
   </div>
   <script src="script.js"></script>
