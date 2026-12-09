@@ -1,0 +1,6 @@
+# AI design tooling (local only)
+.opencode/
+.impeccable/
+
+# OS files
+.DS_Store
